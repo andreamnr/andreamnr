@@ -44,3 +44,7 @@
 ## 6. Containment & Escalation Actions
 * **Immediate Actions Taken / Recommended:** [e.g., Reset user password, revoke active sessions, block source IP at perimeter firewall.]
 * **Escalation Decision:** [e.g., Escalated to Tier-2 Incident Response due to confirmed post-exploitation command execution.]
+
+## 7. Lessons Learned
+* **Immediate Actions Taken / Recommended:** [e.g., Reset user password, revoke active sessions, block source IP at perimeter firewall.]
+* **Escalation Decision:** [e.g., Escalated to Tier-2 Incident Response due to confirmed post-exploitation command execution.]
