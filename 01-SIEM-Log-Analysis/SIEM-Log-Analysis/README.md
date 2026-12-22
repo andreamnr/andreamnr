@@ -29,6 +29,9 @@
 * **Threat Intelligence Enrichment:**
   * Checked IP/hash against VirusTotal / AbuseIPDB: [Result].
 
+    <img width="1004" height="487" alt="image" src="https://github.com/user-attachments/assets/009e6121-b595-4263-9d7b-fb175c406be1" />
+
+
 ## 4. Indicators of Compromise (IOCs)
 
 | Type | Value (Defanged) | Context |
