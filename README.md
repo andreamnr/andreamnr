@@ -8,8 +8,8 @@ Welcome to my cybersecurity portfolio! I am an aspiring **SOC Analyst (Level 1)*
 * **Threat Intelligence:** VirusTotal, AbuseIPDB, CyberChef
 
 ## Featured Lab Investigations
-* https://github.com/andreamnr/andreamnr/tree/main/01-SIEM-Log-Analysis/SIEM-Log-Analysis
+- [01 - SSH Brute-Force Investigation (Splunk)](https://github.com/andreamnr/andreamnr/tree/main/01-SIEM-Log-Analysis/SIEM-Log-Analysis)
 
 ## Contact & Verification
-* **TryHackMe:** `https://tryhackme.com/p/andreamnr
-* **LinkedIn:** `https://www.linkedin.com/in/andreamnr/
+- **TryHackMe:** [View my TryHackMe profile](https://tryhackme.com/p/andreamnr)
+- **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/andreamnr/)
