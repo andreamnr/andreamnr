@@ -11,5 +11,5 @@ Welcome to my cybersecurity portfolio! I am an aspiring **SOC Analyst (Level 1)*
 * [01 - SSH Brute-Force Investigation (Splunk)](./01-Splunk-Brute-Force-Investigation)
 
 ## Contact & Verification
-* **TryHackMe:** `https://tryhackme.com/p/your-username`
-* **LinkedIn:** `https://linkedin.com/in/your-profile`
+* **TryHackMe:** `[https://tryhackme.com/p/your-username`](https://tryhackme.com/p/andreamnr)
+* **LinkedIn:** `[https://linkedin.com/in/your-profile`](https://www.linkedin.com/in/andreamnr/)
